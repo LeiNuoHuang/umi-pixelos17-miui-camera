@@ -29,3 +29,7 @@ A port of MIUI Camera for the Xiaomi Mi 10 running PixelOS 17.0. The ZIP include
 The port started from the PixelExperience Plus Android 13 firmware for the Xiaomi Mi 10. Rights to the original camera app and vendor components belong to their respective owners. [Original firmware thread on XDA](https://xdaforums.com/t/closed-rom-13-umi-unofficial-pixel-experience.4535893/)
 
 Module version 1.0. Authors LeiNuoHuang × GPT-6.2 Sol.
+
+## License
+
+You may use, copy, modify, share, redistribute, and commercially use this project's original module code, changes, and documentation. The only condition is to credit the original project in a reasonable manner when sharing or redistributing the original or a modified version. Third-party components and content are governed by their respective terms. [License terms](LICENSE.md)

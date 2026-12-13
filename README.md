@@ -29,3 +29,7 @@
 移植起點為小米 10 的 PixelExperience Plus Android 13 韌體包。相機與原廠元件的權利屬於各自權利人。[原韌體的 XDA 討論串](https://xdaforums.com/t/closed-rom-13-umi-unofficial-pixel-experience.4535893/)
 
 模組版本 1.0。作者 LeiNuoHuang × GPT-6.2 Sol。
+
+## 授權
+
+本專案自行製作的模組程式、修改與文件，皆可自由使用、重製、修改、分享、再散布及商業使用。唯一條件是在分享或再散布原版或修改版時，以合理方式標明原專案出處。 第三方元件及內容依其各自的授權條款使用。 [授權條款](LICENSE.md)
