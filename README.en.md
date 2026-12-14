@@ -11,7 +11,19 @@ A port of MIUI Camera for the Xiaomi Mi 10 running PixelOS 17.0. The ZIP include
 | Device | Xiaomi Mi 10, codename `umi` |
 | ROM | `PixelOS_umi-17.0-20261211-2207` (Android 17, API 37) |
 | Build number | `1797026855` |
-| Root manager | Version 1.1 was tested on-device only with APatch 11307 and works with the camera ZIP alone. You can try 1.1 on Magisk or KernelSU. On-device compatibility is pending |
+
+## On-device compatibility for 1.1
+
+These results were verified on the Xiaomi Mi 10 (`umi`) and updated on December 14, 2026.
+
+| Root environment | Automatic mounting after reboot | Camera functions verified |
+| --- | --- | --- |
+| Magisk 31.1 | Passed | Rear photo capture and front and rear 1080p recording |
+| KernelSU 3.3.2 stable (umi-compatible kernel, UAPI 7) | Passed | Rear photo capture and front and rear 1080p recording |
+| APatch 11307 | Passed with the ZIP's bundled Magic Mount | Camera startup, rear photo capture, and opening the saved photo from the camera thumbnail |
+| KernelSU Next 3.4.2 | The camera did not mount automatically on reboot | Rear photo capture and front and rear 1080p recording passed after manually running the module mount stage and restarting the Android framework |
+
+The APatch test used the same camera and mount files as the 1.1 release, with 1.2 as the displayed version. Slow motion, panorama, and portrait still need individual checks across all four root environments.
 
 ## What's new in 1.1
 
