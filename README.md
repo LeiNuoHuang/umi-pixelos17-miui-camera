@@ -11,7 +11,12 @@
 | 裝置 | 小米 10（Xiaomi Mi 10，代號 `umi`） |
 | ROM | `PixelOS_umi-17.0-20261211-2207`（Android 17，API 37） |
 | 建置編號 | `1797026855` |
-| Root 管理器 | 僅在 Magisk 上進行實機測試。可用 KernelSU、KernelSU Next、APatch 等其他 Root 管理器試裝，相容性待驗證。相機需要管理器支援掛載模組的 `system` 和 `vendor` 檔案 |
+| Root 管理器 | 1.1 僅在 APatch 11307 上實測，安裝相機 ZIP 後即可使用。Magisk 與 KernelSU 可試裝 1.1，實機相容性待驗證 |
+
+## 1.1 更新內容
+
+- 修正 APatch 模組頁面在相機已能使用時仍顯示「未掛載」的問題。相機檔案改由 ZIP 內建的 Magic Mount 掛載，無需另外安裝掛載模組。
+- 已在 APatch 11307 確認單獨安裝、重開機後掛載、啟動相機、拍照，以及從相機縮圖開啟照片。
 
 ## 功能
 
@@ -28,7 +33,7 @@
 
 移植起點為小米 10 的 PixelExperience Plus Android 13 韌體包。相機與原廠元件的權利屬於各自權利人。[原韌體的 XDA 討論串](https://xdaforums.com/t/closed-rom-13-umi-unofficial-pixel-experience.4535893/)
 
-模組版本 1.0。作者 LeiNuoHuang × GPT-6.2 Sol。
+模組版本 1.1。作者 LeiNuoHuang × GPT-6.2 Sol。
 
 ## 授權
 

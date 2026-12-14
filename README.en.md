@@ -11,7 +11,12 @@ A port of MIUI Camera for the Xiaomi Mi 10 running PixelOS 17.0. The ZIP include
 | Device | Xiaomi Mi 10, codename `umi` |
 | ROM | `PixelOS_umi-17.0-20261211-2207` (Android 17, API 37) |
 | Build number | `1797026855` |
-| Root manager | Tested on-device only with Magisk. You can try KernelSU, KernelSU Next, APatch, or another module-capable root manager. Compatibility is unverified. The camera requires support for mounting the module's `system` and `vendor` files |
+| Root manager | Version 1.1 was tested on-device only with APatch 11307 and works with the camera ZIP alone. You can try 1.1 on Magisk or KernelSU. On-device compatibility is pending |
+
+## What's new in 1.1
+
+- Fixed the APatch Modules page reporting “not mounted” while the camera was usable. The ZIP now uses its bundled Magic Mount to mount the camera files on APatch without a separate mount module.
+- On APatch 11307, verified standalone installation, mounting after reboot, camera startup, photo capture, and opening the saved photo from the camera thumbnail.
 
 ## Features
 
@@ -28,7 +33,7 @@ A port of MIUI Camera for the Xiaomi Mi 10 running PixelOS 17.0. The ZIP include
 
 The port started from the PixelExperience Plus Android 13 firmware for the Xiaomi Mi 10. Rights to the original camera app and vendor components belong to their respective owners. [Original firmware thread on XDA](https://xdaforums.com/t/closed-rom-13-umi-unofficial-pixel-experience.4535893/)
 
-Module version 1.0. Authors LeiNuoHuang × GPT-6.2 Sol.
+Module version 1.1. Authors LeiNuoHuang × GPT-6.2 Sol.
 
 ## License
 
