@@ -23,8 +23,6 @@ These results were verified on the Xiaomi Mi 10 (`umi`) and updated on December 
 | APatch 11307 | Passed with the ZIP's bundled Magic Mount | Camera startup, rear photo capture, and opening the saved photo from the camera thumbnail |
 | KernelSU Next 3.4.2 | The camera did not mount automatically on reboot | Rear photo capture and front and rear 1080p recording passed after manually running the module mount stage and restarting the Android framework |
 
-The APatch test results apply to the GitHub 1.1 release. The 1.2 test package differs from the 1.1 release only in the displayed version in `module.prop`.
-
 Slow motion, panorama, and portrait still need individual checks across all four root environments.
 
 ## What's new in 1.1
