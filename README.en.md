@@ -50,3 +50,7 @@ Module version 1.1. Authors LeiNuoHuang × GPT-6.2 Sol.
 ## License
 
 You may use, copy, modify, share, redistribute, and commercially use this project's original module code, changes, and documentation. The only condition is to credit the original project in a reasonable manner when sharing or redistributing the original or a modified version. Third-party components and content are governed by their respective terms. [License terms](LICENSE.md)
+
+## Experimental AOSP 1.2-test
+
+The [test patch](experimental/aosp-1.2-test.patch) applies to an extracted v1.1 package. It updates umi detection and removes fixed Android and ROM version checks. Compatible camera HAL and vendor libraries are still required. Build 0805 is unverified. The stable version remains v1.1.
