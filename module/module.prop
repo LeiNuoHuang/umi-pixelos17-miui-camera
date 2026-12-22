@@ -1,0 +1,6 @@
+id=umi_miuicamera_holybear
+name=MIUI Camera for Xiaomi Mi 10 (umi) - AOSP
+version=1.2
+versionCode=28
+author=LeiNuoHuang × GPT-6.2 Sol
+description=For AOSP-based ROMs on Xiaomi Mi 10 (umi). No Android or ROM version lock. Requires compatible camera HAL and vendor libraries. Includes offline features. Magisk, APatch and KernelSU.

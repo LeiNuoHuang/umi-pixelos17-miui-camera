@@ -2,15 +2,15 @@
 
 繁體中文（台灣） · [English](README.en.md)
 
-把 MIUI 相機移植到小米 10 的 PixelOS 17.0。單一 ZIP 包含相機及離線功能所需的元件。
+**小米 10（umi）MIUI 相機 v1.2 正式版 · arm64**
 
-## 適用環境
+安裝與開機腳本已移除 Android 版本、PixelOS 建置編號及 ROM 版本限制。模組優先讀取 vendor 裝置代號，必要時改讀系統裝置代號，並保留相機套件與 vendor 函式庫衝突檢查。
 
-| 項目 | 版本 |
-| --- | --- |
-| 裝置 | 小米 10（Xiaomi Mi 10，代號 `umi`） |
-| ROM | `PixelOS_umi-17.0-20261211-2207`（Android 17，API 37） |
-| 建置編號 | `1797026855` |
+本模組適用於 AOSP 系 ROM，實際功能取決於相機 HAL 和 vendor 函式庫。尚未完成跨 ROM 實機驗證。請在 Root 管理器安裝 ZIP 後重新啟動。
+
+[MiuiCamera-umi-AOSP-1.2.zip](https://github.com/LeiNuoHuang/umi-pixelos17-miui-camera/releases/download/v1.2/MiuiCamera-umi-AOSP-1.2.zip) · [SHA-256](MiuiCamera-umi-AOSP-1.2.zip.sha256) · [Scripts](module/)
+
+以下實測紀錄僅適用於 PixelOS 17.0 20261211-2207 上的 v1.1。
 
 ## 1.1 實機相容性
 
@@ -45,12 +45,8 @@
 
 移植起點為小米 10 的 PixelExperience Plus Android 13 韌體包。相機與原廠元件的權利屬於各自權利人。[原韌體的 XDA 討論串](https://xdaforums.com/t/closed-rom-13-umi-unofficial-pixel-experience.4535893/)
 
-模組版本 1.1。作者 LeiNuoHuang × GPT-6.2 Sol。
+模組版本 1.2。作者 LeiNuoHuang × GPT-6.2 Sol。
 
 ## 授權
 
 本專案自行製作的模組程式、修改與文件，皆可自由使用、重製、修改、分享、再散布及商業使用。唯一條件是在分享或再散布原版或修改版時，以合理方式標明原專案出處。 第三方元件及內容依其各自的授權條款使用。 [授權條款](LICENSE.md)
-
-## AOSP 測試分支 1.2-test
-
-[測試補丁](experimental/aosp-1.2-test.patch) 以解壓後的 v1.1 為基礎，調整 umi 識別方式，移除固定的 Android 與 ROM 版本限制。相機 HAL 和 vendor 函式庫仍須相容。尚未驗證 0805，穩定版維持 v1.1。

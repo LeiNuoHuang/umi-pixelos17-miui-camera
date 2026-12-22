@@ -2,15 +2,15 @@
 
 [繁體中文（台灣）](README.md) · English
 
-A port of MIUI Camera for the Xiaomi Mi 10 running PixelOS 17.0. The ZIP includes the camera and the components required by its offline features.
+**MIUI Camera v1.2 for Xiaomi Mi 10 (umi) · arm64**
 
-## Compatibility
+Installation and boot scripts no longer require a specific Android version, PixelOS build or ROM version. The module checks the vendor device name first and falls back to the system device name. It still checks for conflicting camera installations and vendor libraries.
 
-| Item | Version |
-| --- | --- |
-| Device | Xiaomi Mi 10, codename `umi` |
-| ROM | `PixelOS_umi-17.0-20261211-2207` (Android 17, API 37) |
-| Build number | `1797026855` |
+Designed for AOSP-based ROMs. Camera functionality depends on the camera HAL and vendor libraries. Cross-ROM compatibility has not been verified. Install the ZIP in your root manager and reboot.
+
+[MiuiCamera-umi-AOSP-1.2.zip](https://github.com/LeiNuoHuang/umi-pixelos17-miui-camera/releases/download/v1.2/MiuiCamera-umi-AOSP-1.2.zip) · [SHA-256](MiuiCamera-umi-AOSP-1.2.zip.sha256) · [Scripts](module/)
+
+The results below apply to v1.1 on PixelOS 17.0 20261211-2207 only.
 
 ## On-device compatibility for 1.1
 
@@ -45,12 +45,8 @@ Slow motion, panorama, and portrait still need individual checks across all four
 
 The port started from the PixelExperience Plus Android 13 firmware for the Xiaomi Mi 10. Rights to the original camera app and vendor components belong to their respective owners. [Original firmware thread on XDA](https://xdaforums.com/t/closed-rom-13-umi-unofficial-pixel-experience.4535893/)
 
-Module version 1.1. Authors LeiNuoHuang × GPT-6.2 Sol.
+Module version 1.2. Authors LeiNuoHuang × GPT-6.2 Sol.
 
 ## License
 
 You may use, copy, modify, share, redistribute, and commercially use this project's original module code, changes, and documentation. The only condition is to credit the original project in a reasonable manner when sharing or redistributing the original or a modified version. Third-party components and content are governed by their respective terms. [License terms](LICENSE.md)
-
-## Experimental AOSP 1.2-test
-
-The [test patch](experimental/aosp-1.2-test.patch) applies to an extracted v1.1 package. It updates umi detection and removes fixed Android and ROM version checks. Compatible camera HAL and vendor libraries are still required. Build 0805 is unverified. The stable version remains v1.1.
